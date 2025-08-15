@@ -1,0 +1,39 @@
+{
+  "name": "librepix",
+  "version": "1.0.0",
+  "description": "A Cloudflare Workers service that returns Creative Commons licensed images from Flickr based on keywords",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "image",
+    "flickr",
+    "api",
+    "creative-commons"
+  ],
+  "author": "Marcos Basso",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240815.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "eslint": "^8.57.0",
+    "typescript": "^5.5.4",
+    "vitest": "^1.6.0",
+    "wrangler": "^3.71.0"
+  },
+  "dependencies": {
+    "wasm-vips": "^0.0.9"
+  }
+}
