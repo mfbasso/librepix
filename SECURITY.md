@@ -28,10 +28,12 @@ If you discover a security vulnerability in this project, please report it priva
 ### API Keys and Secrets
 
 This project requires:
+
 - **Flickr API Key**: Used for image search
 - **Cloudflare API Token**: For deployment (CI/CD only)
 
 **Important**: Never commit these secrets to the repository. Use:
+
 - `wrangler secret put` for production secrets
 - `.dev.vars` for local development (ignored by git)
 - GitHub Secrets for CI/CD workflows
