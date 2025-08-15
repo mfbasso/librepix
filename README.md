@@ -44,14 +44,19 @@ wrangler secret put FLICKR_API_KEY
 
 ### Configuration
 
-1. **Update wrangler.toml** with your KV and R2 resource IDs:
+1. **Copy configuration template**:
+```bash
+cp wrangler.toml.example wrangler.toml
+```
+
+2. **Update wrangler.toml** with your KV and R2 resource IDs:
 
 ```toml
 [[kv_namespaces]]
 binding = "IMAGE_CACHE_KV"
 id = "your-kv-namespace-id"
 
-[[kv_namespaces]]
+[[kv_namespaces]]  
 binding = "RATE_LIMIT_KV"
 id = "your-rate-limit-kv-id"
 
@@ -60,9 +65,7 @@ binding = "IMAGE_BUCKET"
 bucket_name = "your-r2-bucket-name"
 ```
 
-2. **Create KV namespaces**:
-
-```bash
+3. **Create KV namespaces**:```bash
 wrangler kv:namespace create "IMAGE_CACHE_KV"
 wrangler kv:namespace create "RATE_LIMIT_KV"
 ```

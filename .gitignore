@@ -98,6 +98,8 @@ Thumbs.db
 # Wrangler
 .wrangler/
 worker/
+.dev.vars
+wrangler.toml.local
 
 # Build outputs
 dist/
